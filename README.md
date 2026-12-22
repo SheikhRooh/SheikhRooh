@@ -6,9 +6,9 @@ Computer Science graduate (BSc Hons, First Class, University of Huddersfield, 20
 
 | Project | What it does | Tech |
 |---|---|---|
-| [SparePartFinder](https://github.com/SheikhKamil130/SparePartFinder) | Identifies car parts from a photo and compares live retailer prices. 80.8% test accuracy across 49 part categories. Final year project. | PyTorch, ResNet50, Flask, React |
-| [handwash-stage-classification](https://github.com/SheikhKamil130/handwash-stage-classification) | Classifies the 8 WHO hand-washing stages from photos, with a labelling-error analysis. MobileNetV2 transfer learning reached 68.8% test accuracy vs 37.5% for a CNN from scratch. | TensorFlow/Keras, MobileNetV2 |
-| [student-performance-prediction](https://github.com/SheikhKamil130/student-performance-prediction) | Predicts students' grade class, comparing Logistic Regression with a tuned Random Forest. | scikit-learn, pandas |
+| [SparePartFinder](https://github.com/SheikhRooh/SparePartFinder) | Identifies car parts from a photo and compares live retailer prices. 80.8% test accuracy across 49 part categories. Final year project. | PyTorch, ResNet50, Flask, React |
+| [handwash-stage-classification](https://github.com/SheikhRooh/handwash-stage-classification) | Classifies the 8 WHO hand-washing stages from photos, with a labelling-error analysis. MobileNetV2 transfer learning reached 68.8% test accuracy vs 37.5% for a CNN from scratch. | TensorFlow/Keras, MobileNetV2 |
+| [student-performance-prediction](https://github.com/SheikhRooh/student-performance-prediction) | Predicts students' grade class, comparing Logistic Regression with a tuned Random Forest. | scikit-learn, pandas |
 
 ## Skills
 
